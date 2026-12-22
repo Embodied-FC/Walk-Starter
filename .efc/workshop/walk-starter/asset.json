@@ -1,0 +1,16 @@
+{
+  "id": "walk-starter",
+  "name": "Walk Starter",
+  "version": "1.0.0",
+  "author": "Embodied FC",
+  "description": "用训练任务学习 T2 行走，比较检查点，再把技能装进测试球队。",
+  "path": ".",
+  "kind": "motion",
+  "tags": [
+    "lab",
+    "locomotion",
+    "t2"
+  ],
+  "license": "NOASSERTION",
+  "cover": "cover.png"
+}
