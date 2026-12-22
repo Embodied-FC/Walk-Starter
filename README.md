@@ -31,3 +31,7 @@ python -I -m efc_lab.cli lab match runs/walk-team/team.json --seconds 5 --output
 PPO 从头训练一个修正策略。`walk_residual` 在已有 T2 步态上叠加 31 维关节修正；`scale=0` 时机器人仍使用基础步态。Lab 评估中的 `zero_residual` 是不加修正的对照。比较相同场景的成功率、倒地率和到达时间。若两边都成功 20/20，单凭成功率无法判断修正是否有帮助。
 
 下一轮可以把 `tasks/walk.py` 中 `velocity_tracking` 的权重从 0.015 改为 0.03，保持步数和种子一致。改了奖励权重后，两次总奖励的计算方式不同，应比较上述行为指标。
+
+## 许可证
+
+本仓库自有的训练任务代码、配置和文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。EFC Lab、T2 模型、基础步态权重、训练产出的模型权重及其他第三方材料不因本声明获得授权。
